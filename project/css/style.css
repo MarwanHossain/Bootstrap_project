@@ -1,0 +1,14 @@
+*{
+     font-family: "Poppins", sans-serif;
+}
+.custom-navbar{
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.hero-container{
+    background-image: url("../project_img/home-banner\ \(1\).webp");
+   
+    width: auto;
+    background-size: cover;
+    background-position: center;
+
+}
